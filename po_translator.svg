@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <circle cx="100" cy="100" r="95" fill="#e06c75"/>
+  <circle cx="100" cy="100" r="80" fill="none" stroke="#fff" stroke-width="3"/>
+  <text x="68" y="90" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="30" fill="#fff">PO</text>
+  <path d="M105 75 L135 75" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M120 65 L135 75 L120 85" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="120" y="115" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="26" fill="#fff">文</text>
+  <text x="100" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#f5c6cb">translate</text>
+</svg>
